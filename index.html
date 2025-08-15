@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Lanchonete</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Monte seu Pedido</h1>
+
+        <div class="cardapio">
+            <div class="item">
+                <h2>Hambúrguer</h2>
+                <p>R$ 15,00</p>
+                <button id="btnHamburguer">Adicionar</button>
+            </div>
+
+            <div class="item">
+                <h2>Batata</h2>
+                <p>R$ 8,00</p>
+                <button id="btnBatata">Adicionar</button>
+            </div>
+
+            <div class="item">
+                <h2>Refrigerante</h2>
+                <p>R$ 6,00</p>
+                <button id="btnRefri">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="pedido">
+            <h2>Seu Pedido</h2>
+            <p id="resumoPedido">Nenhum item adicionado</p>
+            <p id="totalPedido">Total: R$ 0,00</p>
+        </div>
+
+        <button id="finalizarBtn" class="finalizar">Finalizar Pedido</button>
+    </div>
+</body>
+</html>
